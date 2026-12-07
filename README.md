@@ -24,6 +24,7 @@ The reason is, we are building this community from scratch and I'm leading it. T
 
 
 # Recent Blog Posts
+- [What Actually Breaks When Your Agent Runs for 50 Steps](https://devkibani.hashnode.dev/what-actually-breaks-when-your-agent-runs-for-50-steps)
 - [Model is the brain, the harness is everything else](https://devkibani.hashnode.dev/model-is-the-brain-the-harness-is-everything-else)
 - [The Last Networking Guide You'll Ever Need](https://devkibani.hashnode.dev/the-last-networking-guide-you-ll-ever-need)
 - [Zero to eBPF: Deep Dive](https://devkibani.hashnode.dev/zero-to-ebpf-deep-dive)
